@@ -1,0 +1,130 @@
+bossbar:
+  title: "&e&l%job% &7| &f%current%/%target% &8(&a%remaining% more required&8) &7| &6Bonus: $%reward%"
+  color: YELLOW
+  style: SEGMENTED_10
+  duration-seconds: 6
+
+jobs:
+  miner:
+    enabled: true
+    name: "&bMiner"
+    target: 20
+    bonus-reward: 500.0
+    default-reward: 1.5
+    items:
+      STONE: 1.0
+      COBBLESTONE: 1.0
+      DEEPSLATE: 1.5
+      COBBLED_DEEPSLATE: 1.5
+      COAL_ORE: 3.0
+      DEEPSLATE_COAL_ORE: 3.5
+      COPPER_ORE: 3.5
+      DEEPSLATE_COPPER_ORE: 4.0
+      IRON_ORE: 6.0
+      DEEPSLATE_IRON_ORE: 7.0
+      GOLD_ORE: 10.0
+      DEEPSLATE_GOLD_ORE: 12.0
+      REDSTONE_ORE: 8.0
+      DEEPSLATE_REDSTONE_ORE: 9.0
+      LAPIS_ORE: 8.0
+      DEEPSLATE_LAPIS_ORE: 9.0
+      DIAMOND_ORE: 25.0
+      DEEPSLATE_DIAMOND_ORE: 30.0
+      EMERALD_ORE: 30.0
+      DEEPSLATE_EMERALD_ORE: 35.0
+      NETHER_QUARTZ_ORE: 6.0
+      NETHER_GOLD_ORE: 8.0
+      ANCIENT_DEBRIS: 75.0
+      NETHERRACK: 1.0
+      BLACKSTONE: 2.0
+      BASALT: 2.0
+      END_STONE: 2.0
+
+  woodcutter:
+    enabled: true
+    name: "&2Woodcutter"
+    target: 20
+    bonus-reward: 500.0
+    default-reward: 2.0
+    items:
+      OAK_LOG: 2.0
+      SPRUCE_LOG: 2.0
+      BIRCH_LOG: 2.0
+      JUNGLE_LOG: 2.5
+      ACACIA_LOG: 2.5
+      DARK_OAK_LOG: 3.0
+      MANGROVE_LOG: 3.0
+      CHERRY_LOG: 3.0
+      PALE_OAK_LOG: 3.0
+      CRIMSON_STEM: 4.0
+      WARPED_STEM: 4.0
+      STRIPPED_OAK_LOG: 2.5
+      STRIPPED_SPRUCE_LOG: 2.5
+      STRIPPED_BIRCH_LOG: 2.5
+      STRIPPED_JUNGLE_LOG: 3.0
+      STRIPPED_ACACIA_LOG: 3.0
+      STRIPPED_DARK_OAK_LOG: 3.5
+      STRIPPED_MANGROVE_LOG: 3.5
+      STRIPPED_CHERRY_LOG: 3.5
+      STRIPPED_PALE_OAK_LOG: 3.5
+      STRIPPED_CRIMSON_STEM: 4.5
+      STRIPPED_WARPED_STEM: 4.5
+
+  digger:
+    enabled: true
+    name: "&6Digger"
+    target: 20
+    bonus-reward: 500.0
+    default-reward: 1.5
+    items:
+      DIRT: 1.0
+      GRASS_BLOCK: 1.5
+      PODZOL: 2.0
+      MYCELIUM: 2.5
+      ROOTED_DIRT: 1.5
+      MUD: 2.0
+      MUDDY_MANGROVE_ROOTS: 2.5
+      SAND: 1.5
+      RED_SAND: 2.0
+      GRAVEL: 2.0
+      CLAY: 3.0
+      SOUL_SAND: 3.0
+      SOUL_SOIL: 3.0
+      SNOW: 1.0
+      SNOW_BLOCK: 1.5
+
+  enchanter:
+    enabled: true
+    name: "&dEnchanter"
+    target: 5
+    bonus-reward: 500.0
+    per-enchant-reward: 15.0
+
+  explorer:
+    enabled: true
+    name: "&aExplorer"
+    target: 10
+    bonus-reward: 500.0
+    chest-open-reward: 20.0
+
+  fisher:
+    enabled: true
+    name: "&3Fisher"
+    target: 10
+    bonus-reward: 500.0
+    catch-reward: 12.0
+
+  hunter:
+    enabled: true
+    name: "&cHunter"
+    target: 15
+    bonus-reward: 500.0
+    kill-reward: 10.0
+
+  builder:
+    enabled: true
+    name: "&eBuilder"
+    target: 20
+    bonus-reward: 500.0
+    per-block-reward: 0.5
+    
