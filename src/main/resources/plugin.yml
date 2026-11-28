@@ -1,0 +1,11 @@
+name: BLAZEJOBS
+version: 1.0.0
+main: com.ayush.blazejobs.BlazeJobs
+api-version: '1.21'
+depend: [Vault]
+softdepend: [Essentials]
+commands:
+  jobs:
+    description: Open 2D jobs GUI or manage jobs
+    usage: /<command> [help|reload]
+    
